@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>An Apology to Mishti</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 700px;
+            width: 100%;
+            overflow: hidden;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 40px 30px;
+            text-align: center;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .heart {
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+            margin: 0 10px;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        .content {
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .message {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 30px;
+            animation: fadeIn 1s ease-out 0.3s both;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .apology-text {
+            background: #f8f9fa;
+            padding: 25px;
+            border-left: 5px solid #f5576c;
+            border-radius: 8px;
+            margin: 25px 0;
+            font-style: italic;
+            color: #555;
+            line-height: 1.9;
+        }
+
+        .reasons {
+            background: #fff5f7;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+            text-align: left;
+        }
+
+        .reasons h3 {
+            color: #f5576c;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .reasons li {
+            margin: 10px 0;
+            color: #555;
+            list-style-position: inside;
+        }
+
+        .promise {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+            font-weight: 500;
+            line-height: 1.8;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(245, 87, 108, 0.6);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #f5576c;
+            border: 2px solid #f5576c;
+        }
+
+        .btn-secondary:hover {
+            background: #f5576c;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #999;
+            font-size: 0.9em;
+        }
+
+        .stars {
+            font-size: 2em;
+            margin: 15px 0;
+            animation: twinkle 2s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .content {
+                padding: 25px 20px;
+            }
+            .message {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Mishti <span class="heart">❤️</span></h1>
+            <p style="font-size: 1.2em; margin-top: 10px;">I'm Sorry</p>
+        </div>
+
+        <div class="content">
+            <div class="stars">✨ 💫 ✨</div>
+
+            <div class="message">
+                <p>Dear Mishti,</p>
+                <p style="margin-top: 15px;">I know I messed up, and I'm truly sorry. I realize how much my actions hurt you, and I hate that I did something I wasn't supposed to do, knowing how easily you get upset.</p>
+            </div>
+
+            <div class="apology-text">
+                "I was thoughtless and insensitive. I should have known better. You deserve someone who respects your feelings and doesn't irritate you intentionally or unintentionally. I failed you, and I'm deeply sorry for that."
+            </div>
+
+            <div class="reasons">
+                <h3>What I understand now:</h3>
+                <ul>
+                    <li>💔 You have a sensitive heart, and I should handle it with care</li>
+                    <li>💔 Even small things matter to you, and I should never dismiss your feelings</li>
+                    <li>💔 My actions have consequences, and I wasn't thinking about how they'd affect you</li>
+                    <li>💔 You deserve respect, patience, and understanding from me</li>
+                    <li>💔 I need to be more mindful and considerate in everything I do</li>
+                </ul>
+            </div>
+
+            <div class="promise">
+                <p><strong>My Promise to You:</strong></p>
+                <p style="margin-top: 15px;">I promise to be more thoughtful, more careful, and more loving. I will work on myself to become the person you deserve. I won't take your feelings for granted anymore. You mean the world to me, Mishti, and I never want to hurt you again.</p>
+            </div>
+
+            <div class="stars">✨ 💫 ✨</div>
+
+            <div class="buttons">
+                <button class="btn btn-primary" onclick="showMessage()">I'm Truly Sorry</button>
+                <button class="btn btn-secondary" onclick="acceptApology()">Forgive Me?</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Made with love and genuine remorse for you, Mishti 💕</p>
+        </div>
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("Mishti, I love you and I'm committed to making things right. Please give me a chance to prove it. ❤️");
+        }
+
+        function acceptApology() {
+            alert("Thank you for giving me another chance. I promise to do better. I love you! 💕");
+        }
+    </script>
+</body>
+</html>
